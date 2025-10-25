@@ -1,0 +1,5 @@
+{
+  "name": "CleanReach Home",
+  "description": "A web application for residents to manage and receive garbage collection alerts. It features a settings panel for notification preferences and a developer zone that uses the Gemini API to generate backend code snippets for cloud functions, Firestore schemas, and smart home integrations.",
+  "requestFramePermissions": []
+}
